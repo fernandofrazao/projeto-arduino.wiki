@@ -1,4 +1,4 @@
-# Controle de temperatura e Luminosidade
+# Controle de Temperatura e Luminosidade
 
 Alunos:
 Fernando Roberto Frazão da Silva – 41821688
