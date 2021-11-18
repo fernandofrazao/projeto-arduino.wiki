@@ -10,4 +10,5 @@ soluções para auxiliar pessoas não tem tempo de deixar a janela aberta para e
 causando problemas no imóvel como mofo e mal cheiro. Além disso é uma ótima solução para
 pessoas que moram em apartamento e querem criar plantas, mas não ficam em casa durante o dia para
 abrir as janelas e/ou cortinas.
-https://github.com/frazaolima/projeto-arduino/issues/2#issue-1057924843
+
+#Diagrama
