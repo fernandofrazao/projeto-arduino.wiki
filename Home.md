@@ -12,3 +12,4 @@ pessoas que moram em apartamento e querem criar plantas, mas não ficam em casa 
 abrir as janelas e/ou cortinas.
 
 # Diagrama
+![WhatsApp Image 2021-11-18 at 01 02 28](https://user-images.githubusercontent.com/45408379/142509726-31dcc344-758c-4e01-9a51-7479779c4525.jpeg)
