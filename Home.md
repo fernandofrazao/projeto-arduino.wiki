@@ -4,3 +4,10 @@
 
 Fernando Roberto Frazão da Silva – 41821688
 Jacques Ferreira Especier – 41834011
+
+Nossa ideia é implementar uma solução com baixo custo, porém que agregue grande valor para seus
+usuários. Estudamos diversos sistemas de automação residencial e decidimos implementar uma destas
+soluções para auxiliar pessoas não tem tempo de deixar a janela aberta para entrar luz natural e vento,
+causando problemas no imóvel como mofo e mal cheiro. Além disso é uma ótima solução para
+pessoas que moram em apartamento e querem criar plantas, mas não ficam em casa durante o dia para
+abrir as janelas e/ou cortinas.
