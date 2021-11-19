@@ -16,3 +16,6 @@ abrir as janelas e/ou cortinas.
 
 # Imagens
 ![IMG_1496](https://user-images.githubusercontent.com/45408379/142555872-2de3171d-ffa7-41f1-8626-c83a4e5832f2.jpeg)
+
+![IMG_1498](https://user-images.githubusercontent.com/45408379/142556299-b05e82e4-50ea-43cc-8192-5a19597506bc.jpg)
+
