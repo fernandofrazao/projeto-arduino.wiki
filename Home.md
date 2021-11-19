@@ -15,3 +15,4 @@ abrir as janelas e/ou cortinas.
 ![WhatsApp Image 2021-11-18 at 01 02 28](https://user-images.githubusercontent.com/45408379/142509726-31dcc344-758c-4e01-9a51-7479779c4525.jpeg)
 
 # Imagens
+![IMG_1496](https://user-images.githubusercontent.com/45408379/142555872-2de3171d-ffa7-41f1-8626-c83a4e5832f2.jpeg)
